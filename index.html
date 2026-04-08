@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title></title>
+        <meta name="description" content="Пример задания">
+        <link rel="stylesheet" href="./style.css" type="text/css">
+        
+        <meta name="viewport">
+    </head>
+    <body>
+        <header id="home">
+            <div class="header-container">
+                <div class="logo">
+                    <div class="logo-text">
+                        VINYL VIBES
+                    </div>
+                </div>
+                <div class="header-titles">
+                    <h1>Музыка на виниле</h1>
+                    <p class="subhead">Магазин пластинок для настоящих ценителей музыки</p>
+                </div>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#slider-block">Новинки</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#catalog">Ассортимент</a></li>
+                        <li><a href="#hit">Хит года</a></li>
+                        <li><a href="#footer">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <section id="slider">
+            <div id="container">
+                <h2>Новинки недели</h2>
+                <div class="slide-image" style="background-image: url(./img/billie\ eilish.jpg);"></div>
+                <div class="slide-image" style="background-image: url(./img/taylor\ swift.jpg);"></div>
+                <div class="slide-image" style="background-image: url(./img/ladygaga.jpg);"></div>
+                <div class="slide-image" style="background-image: url(./img/badbunny.jpg);"></div>
+            </div>
+        </section>
+        <section id="about">
+            <div class="container">
+                <div class="about">
+                    <div class="about-text">
+                        <h2>О магазине Vinyl Vibes</h2>
+                        <p>Мы открылись в 2024 году с одной целью — придать виниловых пластинкам новую жизнь.
+                           У нас вы не найдёте бездушных стеллажей: каждая пластинка прослушана, проверена и ждёт своего владельца.</p>
+                        <p>Наша команда — коллекционеры и музыкальные энтузиасты. Мы помогаем выбрать не просто пластинку, а настроение на вечер.
+                            Расскажем про особенности прессовок, поможем с поиском редких изданий и просто включим любимый альбом за чашкой кофе.</p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <div class="stat-number">2000+</div>
+                                <div class="stat-label">пластинок в наличии</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-numer">50+</div>
+                                <div class="stat-label">редких изданий</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">9.5/10</div>
+                                <div class="stat-label">оценка покупателей</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="img/shop.jpg">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="catalog">
+            <div class="container">
+                <h2>Наш ассортимент</h2>
+                <p class="section-sabhead">Жанры, эпохи, коллекцонные издания - у нас есть все для настоящего звука</p>
+                <div class="catalog-card">
+                    <h3>Рок</h3>
+                    <p>От классики 60-х до современного инди. Beatles, Led Zeppelin, Queen, Arctic Monkeys.</p>
+                </div>
+                <div class="catalog-card">
+                        <h3>Джаз</h3>
+                        <p>Великие импровизации Майлза Дэвиса, Колтрейна, Фицджеральд и современные записи.</p>
+                </div>
+                <div class="catalog-card">
+                        <h3>Поп / R&B</h3>
+                        <p>Michael Jackson, Lady Gaga, Beyoncé, The Weeknd — хиты, которые звучат только лучше на виниле.</p>
+                </div>
+                <div class="catalog-card">
+                        <h3>Классика</h3>
+                        <p>Симфонические оркестры, опера, камерная музыка — эталонные записи на 180g.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="hit">
+            <div class="container">
+                <div class="hit-block">
+                    <div class="hit-content">
+                        <div class="hit-badge"> ХИТ 2025 ГОДА</div>
+                        <h2>Taylor Swift — «1989 (Taylor's Version)»</h2>
+                        <p class="hit-description">Главный винил года по версии наших покупателей! Перезапись культового альбома на тяжёлом 180-граммовом виниле.
+                                                   Эксклюзивное издание включает бонус-треки и постер.</p>
+                        <ul class="hit-features">
+                            <li>Лимитированный тираж</li>
+                            <li>180g качественный винил</li>
+                            <li>Включает 6 неизданных треков</li>
+                            <li>Эксклюзивное оформление разворота</li>
+                        </ul>
+                        <div class="hit-price">70$</div>
+                        <button class="modal-btn" popovertarget="modal">Забронировать</button>
+                        <div class="modal" id="modal" popover>
+                            <form>
+                                <label for="formName">
+                                    <span id="nameMessage"></span>
+                                    <input id="formName" type="text" placeholder="Ваше имя">
+                                </label>
+                                <label for="formPhone">
+                                    <span id="phoneMessage"></span>
+                                    <input id="formPhone" type="text" placeholder="Контактный телефон">
+                                </label>
+                                <label for="formAgreement">
+                                    <span id="agreementMessage"></span>
+                                    <input id="formAgreement" type="checkbox" checked>
+                                    Согласен на обработку переданных контактных данных
+                                </label>
+                                <button id="formButton">Отправить</button>
+                            </form>
+                            <button class="close-modal-btn" popovertarget="modal" popovertargetaction="hide">X</button>
+                        </div>
+                    </div>
+                    <div class="hit-image">
+                        <img src="img/taylor swift.jpg" alt="Taylor Swift винил хит года">
+                        <div class="hit-label">ХИТ ПРОДАЖ</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <div class="logo">
+                    <div class="logo-text">VINYL VIBES</div>
+                </div>
+                <p>Магазин виниловых пластинок</p>
+                <p>тц "Галерея", Минск<br>hello@vinylvibes.ru<br>+375 44 783 93 87</p>
+                <p class="copyright">© 2026, Vinyl vibes. Все права защищены.</p>
+            </div>
+            <div class="footer-nav">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="#home">Главная</a></li>              
+                    <li><a href="#slider-block">Новинки</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#assortment">Ассортимент</a></li>
+                    <li><a href="#hit">Хит года</a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h4>Часы работы</h4>
+                <p>Пн-Пт: 10:00 — 19:00<br>Сб-Вс: 10:00 — 17:00</p>
+            </div>
+        </div>
+    </footer>
+    <script defer src="./script.js "></script>
+    </body>
+</html>
